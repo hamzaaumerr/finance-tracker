@@ -2,6 +2,8 @@
 
 A personal finance tracker built with **Python** and **Streamlit**. Track income and expenses, set category budgets and export your data to CSV or Excel.
 
+### 🔗 Live demo: [https://finance-tracker-python.streamlit.app/](https://finance-tracker-python.streamlit.app/)
+
 ## Features
 
 - Add income and expense transactions with category, note and date
