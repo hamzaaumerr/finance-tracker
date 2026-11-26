@@ -50,13 +50,6 @@ streamlit run app.py
 
 Open http://localhost:8501.
 
-## Run tests
-
-```bash
-pip install -r requirements-dev.txt
-pytest
-```
-
 ## Note on data storage
 
 Data is saved to `finance_data/*.json` on the machine running the app. On the hosted demo, storage is temporary and shared by all visitors, and it resets when the app restarts. **Do not enter real financial data in the public demo.**
